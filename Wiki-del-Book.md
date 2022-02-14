@@ -11,7 +11,10 @@ Usamos extensión `.md` sobre todos los archivos. Es el formato de MarkDown, no 
 Muchas personas desconocen qué es GitHub, y creo que es importante que lo vayan aprendiendo, más si están involucrados con el universo de las criptomonedas. GitHub es uno de las comunidades más grandes a nivel global con el único objetivo de compartir código fuente abierto (y libre), algunos descentralizados, otros centralizados, pero código abierto en fin. Si buscan qué es la Web 3.0, pronto entenderán que GitHub (y comunidades afines) jugarán un papel importantísimo.
 
 ## Cómo colaborar
-Pronto publicaré aquí un paso a paso sobre cómo editar documentos, proponer cambios, etcétera.
 
 Si aún no tienes cuenta en GitHub, puedes ir creando una, es absolutamente gratuita y segura.
+
+- [Cómo crear contenido nuevo](https://github.com/locademiacripto/book/wiki/crear-contenido-nuevo)
+
+
 
