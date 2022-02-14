@@ -3,6 +3,10 @@
 ## El `/book/`
 El libro en sí, usa [Docsify](https://docsify.js.org/) para renderizar el contenido desde `archivos.md` (extensión `.md` es MarkDown) a `HTML` (tal como lo ves en tu navegador web)
 
+### Formato de los archivos
+Usamos extensión `.md` sobre todos los archivos. Es el formato de MarkDown, no es complicado, si no estás familiarizado con el formato, te recomiendo leer esta [guía en español sobre MarkDown](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
+
+
 ## GitHub
 Muchas personas desconocen qué es GitHub, y creo que es importante que lo vayan aprendiendo, más si están involucrados con el universo de las criptomonedas. GitHub es uno de las comunidades más grandes a nivel global con el único objetivo de compartir código fuente abierto (y libre), algunos descentralizados, otros centralizados, pero código abierto en fin. Si buscan qué es la Web 3.0, pronto entenderán que GitHub (y comunidades afines) jugarán un papel importantísimo.
 
