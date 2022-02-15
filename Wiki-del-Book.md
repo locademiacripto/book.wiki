@@ -15,6 +15,6 @@ Muchas personas desconocen qué es GitHub, y creo que es importante que lo vayan
 Si aún no tienes cuenta en GitHub, puedes ir creando una, es absolutamente gratuita y segura.
 
 - [Cómo crear contenido nuevo](https://github.com/locademiacripto/book/wiki/crear-contenido-nuevo)
-
+- [Cómo modificar contenido existente](https://github.com/locademiacripto/book/wiki/modifica-este-contenido)
 
 
