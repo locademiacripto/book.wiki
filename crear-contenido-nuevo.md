@@ -30,6 +30,7 @@ Es muy simple, sigue estos pasos:
 Sale tu avatar, y automáticamente crea texto que puedes editar en esos campos. Es para que expliques por qué propones este archivo nuevo. Es opcional dar muchas explicaciones, no tiene por qué ser algo tedioso. Puedes completarlo, o no, pero lo importante aquí es que presiones el botón "Propose New File". De lo contrario, no habrás creado el archivo (ni la propuesta de cambio).
 
 5. Cuando presionaste el botón "Propose New File", GitHub te muestra un resumen de lo que estás cambiando y te da una nueva posibilidad, de crear lo que se llama "Pull Request":
+
 <img width="219" alt="image" src="https://user-images.githubusercontent.com/11475908/153948367-d62692d7-ada7-4163-be38-c5675f83bb4d.png">
 
 Clic en ese botón verde de "Pull Request" y ...
@@ -40,3 +41,8 @@ Clic en ese botón verde de "Pull Request" y ...
 
 Si finalmente completamos estos datos, y presionamos que deseamos crear el Pull Request, recibiremos aquí tu propuesta de cambios, con el archivo y el contenido que hayas escrito en el archivo.
 
+LISTO! Gracias por tu colaboración 👍
+
+***
+
+Lectura recomendada: "[Cómo encontrar mi fork?](https://github.com/locademiacripto/book/wiki/como-encontrar-mis-cambios)"
