@@ -34,7 +34,7 @@ Podrás editar lo que quieras en el documento y al final del mismo aparecerán l
 
 Clic en ese botón verde de "Pull Request" y ...
 
-6. Último paso:
+8. Último paso:
 
 <img width="919" alt="image" src="https://user-images.githubusercontent.com/11475908/153949202-8007edcd-c0f8-4e05-b156-bca6090175ca.png">
 
