@@ -1,6 +1,6 @@
 > El contenido publicado aquí (en esta suerte de Wiki) es únicamente para quienes quieren colaborar con el desarrollo de este sitio.
 >
-> Puede parecer difícil de entender, pero una vez que te amigas con GitHub todo es fácil. Si necesitas una mano, tengo dos, podes mandarme un privado a [Twitter: @LocademiaCripto](https://twitter.com/LocademiaCripto) o bien en [Telegram: @Walddo](https://t.me/waLddo). Si usas Discord, te espero en ["El Bar" de LocademiaCripto](https://discord.gg/FNTMUcXbef)
+> Puede parecer difícil de entender, pero una vez que te amigas con GitHub todo es fácil. Si necesitas una mano, tengo dos, podes mandarme un privado a por [Telegram: @Walddo](https://t.me/waLddo), o bien mandame un correo electrónico por el formulario de [Contacto de LocademiaCripto](https://www.locademiacripto.com/p/contacto.html)
 
 # Cómo colaborar con el conocimiento
 
