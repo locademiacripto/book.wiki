@@ -1,1 +1,1 @@
-Más en [LocademiaCripto.com](https://www.LocademiaCripto.com)
+Más en [LocademiaDigital.com](https://www.locademiadigital.com)
