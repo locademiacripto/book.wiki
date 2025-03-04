@@ -2,7 +2,7 @@
 >
 > Puede parecer difícil de entender, pero una vez que te amigas con GitHub todo es fácil. Si necesitas una mano, tengo dos, podes mandarme un privado a por [Telegram: @waLddo](https://t.me/waLddo), o bien mandame un correo electrónico por el formulario de [Contacto de LocademiaCripto](https://www.locademiacripto.com/p/contacto.html)
 
-# Cómo colaborar con el conocimiento
+# Cómo ayudar con el conocimiento
 
 Si aún no tienes cuenta en GitHub, puedes ir creando una, es absolutamente gratuita y segura.
 
@@ -10,6 +10,11 @@ Guías paso a paso sobre cómo colaborar con tus conocimientos:
 
 - [Cómo crear contenido nuevo](https://github.com/locademiacripto/book/wiki/crear-contenido-nuevo)
 - [Cómo modificar contenido existente](https://github.com/locademiacripto/book/wiki/modifica-este-contenido)
+
+## Cómo agradecer con un café ☕️, 🍺, o lo que gustes! 
+
+- Con Binance Pay, mi ID para pagos a través de Binance es: 35979794
+- Sino desde cualquier lado, recibo USDT en red BEP20 a esta dirección: 0x2BD29146081578770aFA2e343dB5f1f36BE34Aff (100% DEFI) !
 
 ***
 
