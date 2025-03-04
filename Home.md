@@ -14,7 +14,7 @@ Guías paso a paso sobre cómo colaborar con tus conocimientos:
 ## Cómo agradecer con un café ☕️, 🍺, o lo que gustes! 
 
 - Con Binance Pay, mi ID para pagos a través de Binance es: 35979794
-- Sino desde cualquier lado, recibo USDT en red BEP20 a esta dirección: 0x2BD29146081578770aFA2e343dB5f1f36BE34Aff (100% DEFI) !
+- Sino desde cualquier lado **(100% DEFI)**, recibo USDT en red BEP20 a esta dirección: `0x2BD29146081578770aFA2e343dB5f1f36BE34Aff` 
 
 ***
 
